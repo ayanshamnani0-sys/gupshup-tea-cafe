@@ -5,9 +5,9 @@ Made for the **ICT Lab (CSP-111), Lab 13: Open Ended Lab**, Fall 2026.
 
 ## 🔗 Live Demo
 
-**https://YOUR-USERNAME.github.io/gupshup-tea-cafe/**
+**https://ayanshamnani.github.io/gupshup-tea-cafe/**
 
-*(Replace YOUR-USERNAME with your GitHub username after turning on GitHub Pages.)*
+
 
 ## 📄 Project Description
 
