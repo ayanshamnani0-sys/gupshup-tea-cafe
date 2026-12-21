@@ -53,7 +53,7 @@ gupshup-tea-cafe/
 
 1. Download the repository (green **Code** button → **Download ZIP**) or clone it:
    ```
-   git clone https://github.com/YOUR-USERNAME/gupshup-tea-cafe.git
+   git clone https://github.com/ayanshamnani0-sys/gupshup-tea-cafe.git
    ```
 2. Open the folder.
 3. Double-click `index.html` to open it in any web browser.
