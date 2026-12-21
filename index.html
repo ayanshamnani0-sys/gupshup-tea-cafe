@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gupshup Tea Café | Chai, Snacks & Good Conversations</title>
+
+    <!-- EXTERNAL CSS: main styling of the website is in styles.css -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- INTERNAL CSS: styles used only on this page -->
+    <style>
+        .hero {
+            background-color: #3b2314;
+            color: #fff8ec;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER with logo and navigation menu -->
+    <header>
+        <h1 class="logo">Gupshup <span>Tea Café</span></h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#special">Today's Special</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECTION 1: Hero / Welcome -->
+        <section id="home" class="hero">
+            <h2>Chai, Snacks &amp; Endless Gupshup</h2>
+            <p>Karachi's cosiest corner for a hot cup of chai and good company.</p>
+            <a href="#menu" class="btn">See Our Menu</a>
+        </section>
+
+        <!-- SECTION 2: About -->
+        <section id="about">
+            <h2 class="section-title">About Us</h2>
+            <p class="about-text">
+                Gupshup Tea Café started with a simple idea: every great conversation
+                deserves a great cup of chai. From our famous doodh patti to crispy
+                samosas and warm bun kebabs, everything is made fresh, the desi way.
+                Whether you are a student cramming for exams, friends catching up after
+                work, or a family out for an evening snack, there is always a seat for
+                you at Gupshup.
+            </p>
+
+            <!-- INLINE CSS: this one element is styled directly with the style attribute -->
+            <p style="text-align: center; font-style: italic; color: #b5651d; font-size: 20px;">
+                "Ek cup chai, aur dher saari baatein."
+            </p>
+        </section>
+
+        <!-- SECTION 3: Menu -->
+        <section id="menu">
+            <h2 class="section-title">Our Menu</h2>
+
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <h3>Doodh Patti</h3>
+                    <p>Strong, creamy milk tea brewed slowly, just like home.</p>
+                    <span class="price">Rs. 120</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Karak Chai</h3>
+                    <p>Extra strong chai with cardamom for a proper kick.</p>
+                    <span class="price">Rs. 150</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Kashmiri Pink Chai</h3>
+                    <p>Pink, creamy and topped with crushed pistachios.</p>
+                    <span class="price">Rs. 250</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Green Tea</h3>
+                    <p>Light and refreshing, served with honey and lemon.</p>
+                    <span class="price">Rs. 130</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Aloo Samosa (2 pcs)</h3>
+                    <p>Crispy samosas with spicy potato filling and imli chutney.</p>
+                    <span class="price">Rs. 100</span>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Bun Kebab</h3>
+                    <p>Karachi's favourite street snack with chutney and onions.</p>
+                    <span class="price">Rs. 220</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Today's Special (JavaScript changes this content) -->
+        <section id="special">
+            <h2 class="section-title">Today's Special</h2>
+            <div class="special-box">
+                <p id="special-text">Click the button to see today's special deal!</p>
+                <button id="special-btn" class="btn">Show Today's Special</button>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Contact form (validated with JavaScript) -->
+        <section id="contact">
+            <h2 class="section-title">Contact Us</h2>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <p><strong>Address:</strong> Shop 12, Block 6, Gulshan-e-Iqbal, Karachi</p>
+                    <p><strong>Phone:</strong> 0300-1234567</p>
+                    <p><strong>Email:</strong> hello@gupshupcafe.pk</p>
+                    <p><strong>Timings:</strong> Every day, 4:00 PM to 2:00 AM</p>
+                </div>
+
+                <form id="contact-form" novalidate>
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="e.g. Ali Khan">
+                    <small class="error" id="name-error"></small>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" placeholder="e.g. ali@gmail.com">
+                    <small class="error" id="email-error"></small>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Write your message or booking request..."></textarea>
+                    <small class="error" id="message-error"></small>
+
+                    <button type="submit" class="btn">Send Message</button>
+                    <p id="success-msg"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Gupshup Tea Café, Karachi. All rights reserved.</p>
+        <p>Made for the ICT Lab (CSP-111) Open Ended Lab</p>
+    </footer>
+
+    <!-- JavaScript file is linked at the end so the page loads first -->
+    <script src="script.js"></script>
+</body>
+</html>

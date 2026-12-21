@@ -1,0 +1,82 @@
+AI PROMPTS DOCUMENTATION
+Project: Gupshup Tea Café Website
+Course: ICT Lab (CSP-111), Lab 13 - Open Ended Lab
+AI tool used: Claude
+
+----------------------------------------------------------
+1. BRAND IDENTITY
+----------------------------------------------------------
+Prompt:
+"I am making a website for a small tea café in Karachi called Gupshup.
+Give me a short catchy tagline in English and one fun line in Roman Urdu
+that shows the café is a place for chai and conversations."
+
+Used on website:
+- Tagline: "Chai, Snacks & Endless Gupshup"
+- Roman Urdu line: "Ek cup chai, aur dher saari baatein."
+
+Prompt:
+"Suggest a warm colour scheme for a desi tea café website. Give me the
+hex codes for a dark colour, a main colour, a light background and an accent."
+
+Used on website:
+- Dark brown #3b2314, tea brown #b5651d, cream #fff8ec, light gold #ffd58a
+
+----------------------------------------------------------
+2. SECTION HEADINGS AND BODY CONTENT
+----------------------------------------------------------
+Prompt:
+"Write a welcome line for the top banner of a tea café website. Keep it
+under 15 words and make it feel friendly and local to Karachi."
+
+Used on website:
+- "Karachi's cosiest corner for a hot cup of chai and good company."
+
+Prompt:
+"Write an 'About Us' paragraph (about 70 words) for Gupshup Tea Café.
+Mention fresh desi snacks, doodh patti, and that students, friends and
+families all come here."
+
+Used on website:
+- The paragraph in the About Us section.
+
+----------------------------------------------------------
+3. PRODUCT DESCRIPTIONS (MENU)
+----------------------------------------------------------
+Prompt:
+"Give me 6 menu items for a Pakistani tea café: 4 types of tea and 2 snacks.
+For each item write a one-line description (under 12 words) and a realistic
+price in Pakistani Rupees."
+
+Used on website:
+- Doodh Patti, Karak Chai, Kashmiri Pink Chai, Green Tea,
+  Aloo Samosa, Bun Kebab (with descriptions and prices)
+
+Prompt:
+"Create 7 daily deals for a tea café, one for each day of the week
+(Sunday to Saturday). Keep each deal to one short line with a price."
+
+Used on website:
+- The 7 deals shown by the "Today's Special" button (stored in script.js).
+
+----------------------------------------------------------
+4. CONTACT INFORMATION AND DETAILS
+----------------------------------------------------------
+Prompt:
+"Write sample contact details for a fictional tea café in Gulshan-e-Iqbal,
+Karachi: address, phone number, email and opening hours. These are for a
+student project, so they do not need to be real."
+
+Used on website:
+- Address: Shop 12, Block 6, Gulshan-e-Iqbal, Karachi
+- Phone: 0300-1234567
+- Email: hello@gupshupcafe.pk
+- Timings: Every day, 4:00 PM to 2:00 AM
+
+----------------------------------------------------------
+REFLECTION
+----------------------------------------------------------
+Giving the AI clear details (the café name, city, word limits and the
+number of items) gave much better results than short prompts like
+"write a menu". I edited some of the answers to make them shorter and
+to match the style of the website.
